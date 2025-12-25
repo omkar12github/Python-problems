@@ -1,0 +1,12 @@
+a=10
+b=22
+c=45
+print(bin(a))
+print(bin(b))
+print(bin(c))
+print(oct(a))
+print(oct(b))
+print(oct(c))
+print(hex(a))
+print(hex(b))
+print(hex(c))

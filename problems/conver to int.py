@@ -1,0 +1,12 @@
+i=15
+f=23.33
+b=False
+c=43+8j
+s1="omkar"
+s2="124"
+x=int(f)
+print(x)
+x=int(b)
+print(x)
+x=int(s2)
+print(x)
